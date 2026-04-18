@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A·SHOES — Colección Otoño / Invierno</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ─── HEADER ─── -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <nav class="nav-left">
+        <a href="#coleccion">Colección</a>
+        <a href="#nosotros">Nosotros</a>
+      </nav>
+
+      <a href="#" class="site-logo" aria-label="A-shoes inicio">
+        <span class="logo-letter">A</span>
+        <span class="logo-dot">·</span>
+        <span class="logo-word">SHOES</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Abrir menu de navegacion"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-right">
+        <a href="#galeria">Lookbook</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav class="mobile-nav-links" aria-label="Navegacion movil">
+        <a href="#coleccion">Colección</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#galeria">Lookbook</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero-image-wrap">
+      <img
+        src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=1800&q=85&fit=crop&crop=center"
+        alt="Campaña Otoño Invierno A-shoes"
+        class="hero-img"
+        loading="eager"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-season reveal-up">Otoño · Invierno 2025</p>
+      <h1 class="hero-headline reveal-up delay-1">
+        El arte<br />
+        <em>de pisar</em><br />
+        con alma.
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        Una colección nacida en los Andes.<br />Hecha para durar una vida.
+      </p>
+      <a href="#coleccion" class="hero-cta reveal-up delay-3">Descubrir la colección</a>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Desliza</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── EDITORIAL FEATURE ─── -->
+  <section class="editorial" id="editorial">
+    <div class="editorial-inner container">
+      <div class="editorial-image-side reveal-left">
+        <div class="img-zoom-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1000&q=85&fit=crop&crop=center"
+            alt="Zapato artesanal A-shoes detalle"
+          />
+        </div>
+        <p class="editorial-caption">Lima, Perú — Atelier, 2025</p>
+      </div>
+
+      <div class="editorial-text-side reveal-right">
+        <span class="section-label">La historia</span>
+        <h2 class="editorial-headline">
+          Donde la<br /><em>artesanía</em><br />se convierte<br />en legado.
+        </h2>
+        <p class="editorial-body">
+          Cada par nace de manos que conocen el cuero desde la infancia. En nuestros talleres de Lima, el tiempo no se mide en horas sino en capas: cuero curtido a mano, costuras que resisten décadas, suelas que guardan la memoria del terreno.
+        </p>
+        <p class="editorial-body">
+          Esta temporada exploramos los tonos de la sierra en otoño: ocre, tierra, sombra. Colores que no gritan. Colores que permanecen.
+        </p>
+        <a href="#nosotros" class="text-link">Conoce nuestra historia →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FULL-WIDTH BREAK 1 ─── -->
+  <section class="fullwidth-break reveal-scale">
+    <div class="img-zoom-wrap fullwidth-zoom">
+      <img
+        src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=1800&q=85&fit=crop&crop=center"
+        alt="Atmósfera campaña A-shoes"
+      />
+    </div>
+    <div class="break-text">
+      <span>"Hecho para quienes caminan sin prisa."</span>
+    </div>
+  </section>
+
+  <!-- ─── PRODUCT SHOWCASE ─── -->
+  <section class="products" id="coleccion">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Colección O/I 2025</span>
+        <h2 class="section-title">Piezas de la<br /><em>temporada</em></h2>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Large featured product -->
+        <article class="product-card product-large reveal-up">
+          <div class="product-img-wrap img-zoom-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=900&q=85&fit=crop&crop=center"
+              alt="Bota Sierra — A-shoes"
+            />
+          </div>
+          <div class="product-info">
+            <span class="product-index">01</span>
+            <h3 class="product-name">Bota Sierra</h3>
+            <p class="product-desc">Cuero vacuno curtido vegetal · Suela de goma natural</p>
+            <span class="product-material">Colección Andes</span>
+          </div>
+        </article>
+
+        <!-- Small product -->
+        <article class="product-card product-small reveal-up delay-1">
+          <div class="product-img-wrap img-zoom-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=700&q=85&fit=crop&crop=center"
+              alt="Oxford Lima — A-shoes"
+            />
+          </div>
+          <div class="product-info">
+            <span class="product-index">02</span>
+            <h3 class="product-name">Oxford Lima</h3>
+            <p class="product-desc">Cuero plena flor · Forro en gamuza</p>
+            <span class="product-material">Colección Urbana</span>
+          </div>
+        </article>
+
+        <!-- Small product -->
+        <article class="product-card product-small reveal-up delay-2">
+          <div class="product-img-wrap img-zoom-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=700&q=85&fit=crop&crop=center"
+              alt="Loafer Cusco — A-shoes"
+            />
+          </div>
+          <div class="product-info">
+            <span class="product-index">03</span>
+            <h3 class="product-name">Loafer Cusco</h3>
+            <p class="product-desc">Cuero nobuck · Detalle trenzado artesanal</p>
+            <span class="product-material">Colección Andes</span>
+          </div>
+        </article>
+
+        <!-- Wide product -->
+        <article class="product-card product-wide reveal-up delay-1">
+          <div class="product-img-wrap img-zoom-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=1200&q=85&fit=crop&crop=center"
+              alt="Chelsea Miraflores — A-shoes"
+            />
+          </div>
+          <div class="product-info">
+            <span class="product-index">04</span>
+            <h3 class="product-name">Chelsea Miraflores</h3>
+            <p class="product-desc">Cuero envejecido · Elástico tejido a mano</p>
+            <span class="product-material">Edición Limitada</span>
+          </div>
+        </article>
+
+        <!-- Medium product -->
+        <article class="product-card product-medium reveal-up delay-2">
+          <div class="product-img-wrap img-zoom-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=85&fit=crop&crop=center"
+              alt="Derby Barranco — A-shoes"
+            />
+          </div>
+          <div class="product-info">
+            <span class="product-index">05</span>
+            <h3 class="product-name">Derby Barranco</h3>
+            <p class="product-desc">Cuero acharolado · Suela cuero doble</p>
+            <span class="product-material">Colección Urbana</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FULL-WIDTH BREAK 2 ─── -->
+  <section class="fullwidth-break fullwidth-break--tall reveal-scale">
+    <div class="img-zoom-wrap fullwidth-zoom">
+      <img
+        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1800&q=85&fit=crop&crop=center"
+        alt="Campaña editorial A-shoes hombre"
+      />
+    </div>
+    <div class="break-text break-text--bottom-right">
+      <p class="break-large-text">O / I</p>
+      <p class="break-large-text">2025</p>
+    </div>
+  </section>
+
+  <!-- ─── SOBRE NOSOTROS ─── -->
+  <section class="nosotros" id="nosotros">
+    <div class="nosotros-inner container">
+
+      <div class="nosotros-text reveal-up">
+        <span class="section-label">Nuestra historia</span>
+        <h2 class="nosotros-headline">
+          Nacidos en Lima.<br />
+          <em>Hechos para el mundo.</em>
+        </h2>
+      </div>
+
+      <div class="nosotros-columns">
+        <div class="nosotros-col reveal-left">
+          <p>
+            A·Shoes nació en 2003 en el corazón del distrito de Miraflores, Lima. Lo que comenzó como un pequeño taller familiar se convirtió en una de las marcas de calzado más respetadas del país. Nuestro fundador, Alejandro Quispe, aprendió el oficio de su padre y su abuelo: zapateros de Cusco con más de un siglo de tradición.
+          </p>
+          <p>
+            Hoy, cada par que sale de nuestro atelier lleva consigo tres generaciones de saber hacer. Ninguna máquina puede replicar lo que las manos de un maestro zapatero imprimen en el cuero.
+          </p>
+        </div>
+        <div class="nosotros-col reveal-right">
+          <p>
+            Trabajamos exclusivamente con cueros de origen peruano, seleccionados a mano y curtidos con técnicas tradicionales que preservan la integridad de la piel. Nuestra filosofía es simple: lo verdaderamente lujoso no caduca.
+          </p>
+          <p>
+            Cada colección es una conversación entre el pasado y el presente: formas clásicas reinterpretadas con la sensibilidad contemporánea de Lima, una ciudad que siempre ha sabido reinventarse sin perder su esencia.
+          </p>
+          <div class="nosotros-stat">
+            <span class="stat-number">22</span>
+            <span class="stat-label">años de artesanía</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="nosotros-image reveal-up delay-2">
+        <div class="img-zoom-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=1400&q=85&fit=crop&crop=center"
+            alt="Taller artesanal A-shoes Lima"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── GALLERY / LOOKBOOK ─── -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Lookbook</span>
+        <h2 class="section-title">La vida<br /><em>en movimiento</em></h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--tall reveal-up">
+          <div class="img-zoom-wrap">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=85&fit=crop&crop=center" alt="Lookbook A-shoes 1" />
+          </div>
+        </div>
+        <div class="gallery-item reveal-up delay-1">
+          <div class="img-zoom-wrap">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=85&fit=crop&crop=center" alt="Lookbook A-shoes 2" />
+          </div>
+        </div>
+        <div class="gallery-item reveal-up delay-2">
+          <div class="img-zoom-wrap">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&q=85&fit=crop&crop=center" alt="Lookbook A-shoes 3" />
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--wide reveal-up delay-1">
+          <div class="img-zoom-wrap">
+            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&q=85&fit=crop&crop=center" alt="Lookbook A-shoes 4" />
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--tall reveal-up delay-2">
+          <div class="img-zoom-wrap">
+            <img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=800&q=85&fit=crop&crop=center" alt="Lookbook A-shoes 5" />
+          </div>
+        </div>
+        <div class="gallery-item reveal-up delay-3">
+          <div class="img-zoom-wrap">
+            <img src="https://images.unsplash.com/photo-1475180098004-ca77a66827be?w=800&q=85&fit=crop&crop=center" alt="Lookbook A-shoes 6" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACTO ─── -->
+  <section class="contacto" id="contacto">
+    <div class="contacto-inner container">
+      <div class="contacto-header reveal-up">
+        <span class="section-label">Contacto</span>
+        <h2 class="contacto-headline">
+          Hablemos<br /><em>de zapatos.</em>
+        </h2>
+        <p class="contacto-sub">
+          Para consultas sobre colecciones, encargos personalizados o visitas a nuestro atelier en Lima.
+        </p>
+      </div>
+
+      <div class="contacto-layout">
+        <div class="contacto-form-wrap reveal-left">
+          <form class="contacto-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="asunto">Asunto</label>
+              <input type="text" id="asunto" name="asunto" placeholder="¿En qué podemos ayudarte?" />
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos..."></textarea>
+            </div>
+            <button type="submit" class="form-btn">
+              <span>Enviar mensaje</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M1 8h14M9 2l6 6-6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <div class="contacto-info reveal-right">
+          <div class="info-block">
+            <span class="info-label">Atelier Lima</span>
+            <p>Av. La Mar 812, Miraflores<br />Lima 15074, Perú</p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Horario</span>
+            <p>Lunes a Sábado<br />10:00 — 19:00</p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Correo</span>
+            <p>hola@ashoes.pe</p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Síguenos</span>
+            <div class="social-links">
+              <a href="#" class="social-link">Instagram</a>
+              <a href="#" class="social-link">Pinterest</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-top">
+        <a href="#" class="footer-logo">
+          <span class="logo-letter">A</span>
+          <span class="logo-dot">·</span>
+          <span class="logo-word">SHOES</span>
+        </a>
+        <p class="footer-tagline">Artesanía peruana.<br />Desde Lima, para el mundo.</p>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 A·Shoes. Todos los derechos reservados.</p>
+        <nav class="footer-nav">
+          <a href="#">Política de privacidad</a>
+          <a href="#">Términos de uso</a>
+          <a href="#">Cuidado del calzado</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
